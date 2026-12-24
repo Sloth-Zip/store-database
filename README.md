@@ -1,5 +1,9 @@
 # Store Database
 
+![banner](banner.svg)
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+
 A small SQL database for a computer accessories store, written for SQLite. All data is made up.
 
 ## Tables
